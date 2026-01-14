@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Developer</title>
+  <meta name="description" content="Portfolio and projects" />
+  <link rel="stylesheet" href="jj.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#hero">Pornhub</a>
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="primaryNav">
+        ☰
+      </button>
+      <nav id="primaryNav" class="nav">
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <h1>Hello — I'm Sivin</h1>
+        <p class="lead">I build web apps and solve problems with code. Frontend, backend, or full-stack — I enjoy shipping working software.</p>
+        <p>
+          <a class="btn" href="#projects">See projects</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="grid projects-grid">
+          <article class="card">
+            <h3>Project One</h3>
+            <p>Short description of the project. Tech: HTML, CSS, JS</p>
+            <p><a href="#" class="link">View demo</a> · <a href="#" class="link">Source</a></p>
+          </article>
+
+          <article class="card">
+            <h3>Project Two</h3>
+            <p>Short description of the project. Tech: Node, Express</p>
+            <p><a href="#" class="link">View demo</a> · <a href="#" class="link">Source</a></p>
+          </article>
+
+          <article class="card">
+            <h3>Project Three</h3>
+            <p>Short description of the project. Tech: React</p>
+            <p><a href="#" class="link">View demo</a> · <a href="#" class="link">Source</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section alt">
+      <div class="container">
+        <h2>About</h2>
+        <p>Write a short bio here about your background, skills, and what you're looking for. Example: 5+ years building web applications; enjoys clean UX and performant frontends.</p>
+        <ul class="skills">
+          <li>JavaScript / TypeScript</li>
+          <li>Node.js / Express</li>
+          <li>React / Vue</li>
+          <li>Databases (Postgres, MongoDB)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>If you'd like to reach out, send an email or use the contact link below.</p>
+        <p>
+          <a class="btn" href="mailto:you@example.com?subject=Hi%20There">Email me</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name — <a href="#">GitHub</a> · <a href="#">Twitter</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
